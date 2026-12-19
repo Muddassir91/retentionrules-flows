@@ -19,7 +19,7 @@
   var answers = {
     annual_revenue: '',
     website_url: '',
-    team_size: ''
+    flow_share: ''
   };
 
   function sessionId() {
@@ -143,9 +143,9 @@
   }
 
   function isQualified() {
-    var revenueQualified = ['500k_1m', '1m_3m', '3m_10m', '10m_plus'].indexOf(answers.annual_revenue) > -1;
-    var teamQualified = ['10_15', '16_50', '51_plus'].indexOf(answers.team_size) > -1;
-    return revenueQualified && teamQualified && isValidStoreUrl(answers.website_url);
+    var revenueQualified = ['1m_3m', '3m_10m', '10m_plus'].indexOf(answers.annual_revenue) > -1;
+    var flowQualified = ['under_15', 'not_sure'].indexOf(answers.flow_share) > -1;
+    return revenueQualified && flowQualified && isValidStoreUrl(answers.website_url);
   }
 
   function calendarWithLeadData() {
@@ -153,7 +153,7 @@
       source: 'dtc_qualifier',
       session_id: leadSessionId,
       annual_revenue: answers.annual_revenue,
-      team_size: answers.team_size,
+      flow_share: answers.flow_share,
       website_url: answers.website_url
     });
     return calendarUrl + (calendarUrl.indexOf('?') > -1 ? '&' : '?') + params.toString();

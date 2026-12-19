@@ -25,8 +25,7 @@
           <p class="obz-qualify-kicker">Revenue check</p>
           <h1>What is your current annual revenue range?</h1>
           <div class="obz-choice-list" role="radiogroup" aria-label="Annual revenue range">
-            <button type="button" class="obz-choice" data-value="under_500k" data-qualifies="false">Under $500K</button>
-            <button type="button" class="obz-choice" data-value="500k_1m" data-qualifies="true">$500K to $1M</button>
+            <button type="button" class="obz-choice" data-value="under_1m" data-qualifies="false">Under $1M</button>
             <button type="button" class="obz-choice" data-value="1m_3m" data-qualifies="true">$1M to $3M</button>
             <button type="button" class="obz-choice" data-value="3m_10m" data-qualifies="true">$3M to $10M</button>
             <button type="button" class="obz-choice" data-value="10m_plus" data-qualifies="true">$10M+</button>
@@ -44,16 +43,14 @@
           <button type="button" class="obz-button obz-next-button">Continue</button>
         </section>
 
-        <section class="obz-qualify-step" data-step="2" data-question-id="team_size" data-question-type="choice">
-          <p class="obz-qualify-kicker">Team check</p>
-          <h1>How many total team members are in your business?</h1>
-          <div class="obz-choice-list" role="radiogroup" aria-label="Total team members in the business">
-            <button type="button" class="obz-choice" data-value="just_me" data-qualifies="false">Just me</button>
-            <button type="button" class="obz-choice" data-value="2_5" data-qualifies="false">2 to 5 people</button>
-            <button type="button" class="obz-choice" data-value="6_9" data-qualifies="false">6 to 9 people</button>
-            <button type="button" class="obz-choice" data-value="10_15" data-qualifies="true">10 to 15 people</button>
-            <button type="button" class="obz-choice" data-value="16_50" data-qualifies="true">16 to 50 people</button>
-            <button type="button" class="obz-choice" data-value="51_plus" data-qualifies="true">51+ people</button>
+        <section class="obz-qualify-step" data-step="2" data-question-id="flow_share" data-question-type="choice">
+          <p class="obz-qualify-kicker">Email check</p>
+          <h1>How much of your revenue comes from email flows today?</h1>
+          <div class="obz-choice-list" role="radiogroup" aria-label="Share of revenue from email flows">
+            <button type="button" class="obz-choice" data-value="under_15" data-qualifies="true">Less than 15%</button>
+            <button type="button" class="obz-choice" data-value="15_25" data-qualifies="false">15% to 25%</button>
+            <button type="button" class="obz-choice" data-value="over_25" data-qualifies="false">More than 25%</button>
+            <button type="button" class="obz-choice" data-value="not_sure" data-qualifies="true">I’m not sure</button>
           </div>
         </section>
       </form>
@@ -67,6 +64,6 @@
     </section>
   </main>
 
-  <script src="/js/dtc-qualifier.js?v=40"></script>
+  <script src="/js/dtc-qualifier.js?v=41"></script>
 </body>
 </html>
