@@ -2255,7 +2255,7 @@ img {
 }
 
 .obz-subhead {
-  width: min(690px, 100%);
+  width: min(920px, 100%);
   margin: 0;
   color: var(--obz-muted);
   font-size: clamp(1rem, 1.45vw, 1.2rem);
